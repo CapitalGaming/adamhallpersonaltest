@@ -1,0 +1,216 @@
+:root{--navy:#172d4b;--blue:#527da6;--ivory:#eee9df;--paper:#f7f4ee;--copper:#c77d55;--ink:#252a31;--muted:#737b83;--line:rgba(37,42,49,.17);--surface:#e6e0d5;--shadow:0 18px 60px rgba(18,34,54,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;transition:background .35s,color .35s}body.dark{--paper:#151b23;--ivory:#202a36;--surface:#222d39;--ink:#e9e6df;--muted:#a4adb7;--line:rgba(233,230,223,.17);--navy:#0d1724;--blue:#8cb2d4;--copper:#e2a17a}
+a{color:inherit;text-decoration:none}.page-wrap{width:min(1160px,calc(100% - 64px));margin-inline:auto}.site-header{height:78px;padding:0 max(32px,calc((100vw - 1160px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:10;background:var(--paper)}.wordmark{font:700 19px "Space Grotesk",sans-serif;letter-spacing:-.07em}.wordmark span,.blue-dot{color:var(--copper)}.main-nav{display:flex;gap:27px}.main-nav a,.theme-toggle,.menu-toggle{font:500 11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.main-nav a{padding:8px 0;position:relative}.main-nav a:hover,.main-nav a.active{color:var(--ink)}.main-nav a.active:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:2px;background:var(--copper)}.theme-toggle,.menu-toggle{border:1px solid var(--line);background:transparent;padding:10px 12px;cursor:pointer;color:var(--ink)}.theme-icon{font-size:15px;margin-right:7px}.menu-toggle{display:none}
+.hero{min-height:650px;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:7%;position:relative;padding-top:50px;padding-bottom:90px}.hero-portrait{height:510px;position:relative;display:flex;align-items:flex-end;justify-content:center}.portrait-placeholder{height:94%;width:84%;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(150deg,#c6d2db,#839db2 58%,#425d78);clip-path:polygon(11% 0,87% 0,100% 100%,0 100%)}.portrait-placeholder:before{content:"";position:absolute;width:46%;height:38%;border-radius:50% 50% 44% 44%;background:#263849;top:14%;left:27%;filter:blur(1px)}.portrait-placeholder:after{content:"";position:absolute;width:75%;height:65%;border-radius:48% 48% 0 0;background:#263849;bottom:-16%;left:12.5%}.portrait-note{position:absolute;z-index:2;top:46%;font:500 10px/1.7 "DM Mono",monospace;letter-spacing:.18em;text-align:center;color:#edf1f2}.portrait-cross{position:absolute;z-index:3;right:8%;top:7%;font-size:42px;color:#f1c3a4}.portrait-caption{position:absolute;bottom:-24px;left:0;font:10px "DM Mono",monospace;letter-spacing:.08em;color:var(--muted)}.hero-copy{padding-top:10px;max-width:560px}.eyebrow{font:500 10px "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}.hero h1{font:600 clamp(90px,13vw,160px)/.85 "Space Grotesk",sans-serif;letter-spacing:-.1em;margin:34px 0 26px}.hero h2{font:500 clamp(25px,3vw,38px)/1.1 "Space Grotesk",sans-serif;letter-spacing:-.055em;margin:0 0 25px}.hero h2 span{color:var(--blue)}.intro-copy{font-size:15px;line-height:1.8;max-width:490px;color:var(--muted)}.text-link{display:inline-flex;gap:18px;align-items:center;margin-top:20px;padding-bottom:7px;border-bottom:1px solid var(--copper);font:500 11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.06em}.text-link span{color:var(--copper)}.hero-index{position:absolute;bottom:35px;right:0;font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.1em}
+.about-strip{padding:100px 0 95px;border-top:1px solid var(--line);display:grid;grid-template-columns:.7fr 1.3fr;column-gap:8%;align-items:start}.section-heading h2{font:500 48px "Space Grotesk",sans-serif;letter-spacing:-.07em;margin:12px 0}.section-heading h2 em,.writing-teaser h2 em{color:var(--blue);font-style:normal}.bio-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}.bio-item{padding:18px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:9px}.bio-item span{font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.1em}.bio-item strong{font:500 18px "Space Grotesk",sans-serif}.small-note{font:11px "DM Mono",monospace;color:var(--muted);grid-column:2;margin-top:20px}
+.home-interests{padding:100px 0 115px}.section-topline{display:flex;align-items:center;justify-content:space-between}.section-topline .text-link{margin:0}.display-heading{font:500 clamp(50px,8vw,100px)/.95 "Space Grotesk",sans-serif;letter-spacing:-.08em;margin:35px 0 50px}.display-heading span{color:var(--blue)}.interest-tags{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.interest-tags a{padding:22px 15px 22px 0;border-bottom:1px solid var(--line);font:500 21px "Space Grotesk",sans-serif;transition:padding .25s,color .25s}.interest-tags a:hover{padding-left:12px;color:var(--blue)}.interest-tags sup{font:10px "DM Mono",monospace;color:var(--copper);margin-left:8px}
+.home-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-bottom:110px}.feature-panel{min-height:390px;padding:30px;position:relative;overflow:hidden;transition:transform .3s}.feature-panel:hover{transform:translateY(-5px)}.music-panel{background:var(--navy);color:#f3f0e9}.project-panel{background:#d8e1e6;color:#1d2d3d}.feature-symbol{position:absolute;right:30px;top:55px;font-size:90px;opacity:.65}.feature-panel h2{font:500 clamp(38px,5vw,60px)/.98 "Space Grotesk",sans-serif;letter-spacing:-.07em;margin:65px 0 0}.feature-panel h2 em{color:#d99a73;font-style:normal}.project-panel h2 em{color:#527da6}.feature-bottom{position:absolute;bottom:28px;left:30px;font:10px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em}
+.writing-teaser{padding:75px 0 115px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr .65fr;gap:10%;align-items:end}.writing-teaser h2{font:500 clamp(45px,7vw,78px)/.98 "Space Grotesk",sans-serif;letter-spacing:-.075em;margin:24px 0 0}.writing-teaser-side p{font-size:15px;line-height:1.8;color:var(--muted);max-width:330px}
+.site-footer{border-top:1px solid var(--line);min-height:90px;display:flex;align-items:center;justify-content:space-between;font:10px "DM Mono",monospace;color:var(--muted);letter-spacing:.05em}.site-footer .wordmark{color:var(--ink)}
+.subpage{padding-top:105px;padding-bottom:120px;min-height:75vh}.page-title{font:600 clamp(60px,10vw,120px)/.95 "Space Grotesk",sans-serif;letter-spacing:-.09em;margin:28px 0}.page-title span{color:var(--blue)}.page-lede{font-size:17px;line-height:1.7;color:var(--muted);max-width:580px;margin-bottom:80px}
+.interest-list{border-top:1px solid var(--line)}.interest-row{display:grid;grid-template-columns:70px 1fr 30px;gap:20px;align-items:start;padding:30px 0;border-bottom:1px solid var(--line);scroll-margin-top:100px}.interest-number{font:11px "DM Mono",monospace;color:var(--copper);padding-top:12px}.interest-row h2{font:500 34px "Space Grotesk",sans-serif;letter-spacing:-.05em;margin:0 0 8px}.interest-row p{font-size:14px;line-height:1.7;color:var(--muted);max-width:650px;margin:0}.interest-mark{color:var(--blue);font-size:22px}
+.music-intro{background:var(--navy);color:#f3f0e9;padding:50px;display:grid;grid-template-columns:.7fr 1fr;gap:8%;align-items:center;min-height:350px}.vinyl-art{width:min(250px,100%);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#10151c 0 2px,#252d38 3px 5px);display:grid;place-items:center;box-shadow:0 20px 50px #080d1490;animation:slowspin 22s linear infinite}.vinyl-label{width:34%;aspect-ratio:1;border-radius:50%;background:var(--copper);display:grid;place-content:center;text-align:center;color:#1b2631;font:600 18px "Space Grotesk",sans-serif}.vinyl-label span{font-size:25px}.music-intro h2{font:500 45px/.98 "Space Grotesk",sans-serif;letter-spacing:-.06em;margin:18px 0}.music-intro p:not(.eyebrow){color:#c7d1da;line-height:1.7;font-size:14px;max-width:400px}.music-embed{display:grid;grid-template-columns:1fr .7fr;gap:10%;align-items:center;padding:75px 0}.music-embed h2{font:500 32px "Space Grotesk",sans-serif;letter-spacing:-.05em}.music-embed p:not(.eyebrow){font-size:14px;color:var(--muted);line-height:1.8;max-width:520px}.embed-placeholder{min-height:180px;background:var(--surface);display:grid;place-content:center;text-align:center;gap:10px;color:var(--blue)}.embed-placeholder span{font-size:45px}.embed-placeholder small{font:10px/1.6 "DM Mono",monospace;letter-spacing:.1em;color:var(--muted)}
+.project-empty,.writing-empty{text-align:center;padding:80px 20px;background:var(--surface)}.project-asterisk{font-size:50px;color:var(--copper)}.project-empty h2,.writing-empty h2{font:500 clamp(38px,6vw,65px)/1 "Space Grotesk",sans-serif;letter-spacing:-.07em;margin:20px 0}.project-empty p:not(.eyebrow),.writing-empty p:not(.eyebrow){color:var(--muted);font-size:14px;line-height:1.8;max-width:480px;margin:0 auto}.project-empty+.small-note{text-align:center;margin-top:25px}.writing-bigmark{font:150px/.7 Georgia,serif;color:var(--copper)}.writing-empty .text-link{margin-top:30px}
+.article-page{max-width:850px;padding-top:70px;padding-bottom:100px}.back-link{font:11px "DM Mono",monospace;text-transform:uppercase;color:var(--muted)}.article-header{max-width:720px;margin:85px auto 65px}.article-header h1{font:600 clamp(48px,8vw,86px)/.98 "Space Grotesk",sans-serif;letter-spacing:-.08em;margin:22px 0}.article-header h1 em{color:var(--blue);font-style:normal}.article-deck{font-size:19px;color:var(--muted);line-height:1.6}.article-meta{font:10px "DM Mono",monospace;letter-spacing:.1em;margin-top:35px;color:var(--muted)}.article-meta span{color:var(--copper);padding:0 8px}.article-body{max-width:650px;margin:auto;font:17px/1.9 "DM Sans",sans-serif}.article-body h2{font:500 30px "Space Grotesk",sans-serif;letter-spacing:-.04em;margin:55px 0 12px}.article-body p{margin:0 0 25px}.article-body blockquote{border-left:3px solid var(--copper);margin:45px 0;padding:8px 0 8px 25px;font:italic 24px/1.5 "Space Grotesk",sans-serif;color:var(--blue)}.article-placeholder{padding:20px;background:var(--surface);font-style:italic;color:var(--muted)}.article-end{display:block;width:max-content;margin:65px auto 0}
+@keyframes slowspin{to{transform:rotate(360deg)}}body.page-leaving main{opacity:0;transform:translateY(8px)}main{transition:opacity .22s ease,transform .22s ease}
+@media(max-width:760px){.page-wrap{width:calc(100% - 38px)}.site-header{height:68px;padding:0 19px}.main-nav{display:none;position:absolute;top:67px;left:0;right:0;padding:20px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;gap:17px}.main-nav.open{display:flex}.menu-toggle{display:block}.theme-toggle{margin-left:auto;margin-right:10px}.theme-label{display:none}.hero{grid-template-columns:1fr;gap:45px;padding-top:35px;padding-bottom:75px}.hero-portrait{height:370px;width:78%;margin:auto}.hero-copy{padding:0}.hero h1{font-size:100px;margin:20px 0}.hero-index{bottom:25px}.about-strip{grid-template-columns:1fr;gap:25px;padding:65px 0}.small-note{grid-column:1}.home-interests{padding:70px 0}.interest-tags{grid-template-columns:1fr 1fr}.interest-tags a{font-size:18px}.home-feature-grid{grid-template-columns:1fr;padding-bottom:70px}.feature-panel{min-height:320px}.writing-teaser{grid-template-columns:1fr;gap:30px;padding:65px 0 80px}.site-footer{gap:15px;flex-wrap:wrap;padding:22px 0}.subpage{padding-top:70px}.page-lede{margin-bottom:50px}.interest-row{grid-template-columns:35px 1fr 20px;gap:10px}.interest-row h2{font-size:27px}.music-intro{grid-template-columns:1fr;padding:30px;gap:30px}.vinyl-art{width:180px;margin:auto}.music-embed{grid-template-columns:1fr;gap:25px;padding:55px 0}.article-header{margin:60px auto 45px}.article-body{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.portrait-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+}
+.music-embed {
+    display: grid;
+    grid-template-columns: 0.8fr 1.5fr;
+    gap: 40px;
+    align-items: center;
+    margin-top: 70px;
+    padding: 35px;
+    border: 1px solid var(--line);
+}
+@media (max-width: 700px) {
+    .music-embed {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+}
+/* =================================
+   MOBILE RESPONSIVENESS
+   ================================= */
+
+@media (max-width: 700px) {
+
+    /* General page layout */
+    .page-wrap {
+        width: calc(100% - 36px);
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Prevent elements from overflowing */
+    img, iframe {
+        max-width: 100%;
+    }
+
+    /* Homepage hero */
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .hero-portrait {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    /* Page headings */
+    .page-title {
+        font-size: clamp(42px, 11vw, 64px);
+    }
+
+    /* Music section */
+    .music-embed {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .music-embed iframe {
+        width: 100%;
+    }
+
+    /* Prevent grid children from forcing overflow */
+    .hero > *,
+    .music-embed > * {
+        min-width: 0;
+    }
+
+}
+/* Container for all writing cards */
+.writing-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+/* Individual card layout (side-by-side) */
+.writing-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1); /* subtle border for dark mode */
+  background: rgba(255, 255, 255, 0.03);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.writing-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Fixed thumbnail box */
+.writing-cover {
+  flex: 0 0 220px; /* Always 220px wide, won't shrink or grow */
+  height: 140px;   /* Fixed height so every card matches */
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+/* Force image to fill the box nicely without stretching */
+.writing-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* Crops excess edges evenly */
+  object-position: center; /* Keeps the middle of the photo in view */
+  display: block;
+}
+
+/* Text info section */
+.writing-info {
+  flex: 1; /* Takes up remaining space */
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.writing-info .eyebrow {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  opacity: 0.7;
+}
+
+.writing-info h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.35rem;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.writing-info p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  margin: 0;
+  opacity: 0.75;
+  line-height: 1.5;
+}
+
+.writing-date {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  opacity: 0.55;
+  margin-top: 0.35rem;
+}
+
+/* Arrow on the right */
+.writing-arrow {
+  font-size: 1.25rem;
+  opacity: 0.6;
+  padding-right: 0.5rem;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.writing-card:hover .writing-arrow {
+  opacity: 1;
+  transform: translate(3px, -3px);
+}
+
+/* Stack cleanly on small mobile screens */
+@media (max-width: 680px) {
+  .writing-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .writing-cover {
+    width: 100%;
+    flex: none;
+    height: 180px;
+  }
+
+  .writing-arrow {
+    display: none; /* Optional: hides arrow on mobile for a cleaner look */
+  }
+}
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: currentColor; /* Matches your text/accent color in light & dark mode */
+  z-index: 9999;
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
